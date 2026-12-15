@@ -2,6 +2,6 @@
   "name": "comment",
   "private": true,
   "dependencies": {
-    "@waline/vercel": "1.43.9"
+    "@waline/vercel": "1.44.0"
   }
 }
